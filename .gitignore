@@ -31,3 +31,5 @@ uvm/work/
 uvm/transcript
 /tests/random/runs/
 /docker/last-run-metrics.json
+/metrics/_capture/
+/.railway-import/
